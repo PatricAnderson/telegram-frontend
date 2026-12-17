@@ -3,8 +3,8 @@ import { Terminal, Play, Square, Activity, KeyRound, Upload, PlusCircle, Trash2,
 
 // --- CONFIGURAÇÃO OBRIGATÓRIA ---
 // Substitua pelos seus links do Railway
-const API_URL = "https://camcorders-camps-kind-fellow.trycloudflare.com"; 
-const WS_URL = "wss://camcorders-camps-kind-fellow.trycloudflare.com/ws";
+const API_URL = "https://lesson-bath-sister-parade.trycloudflare.com"; 
+const WS_URL = "wss://lesson-bath-sister-parade.trycloudflare.com/ws";
 
 const APP_NAME = "Painel do Cliente";
 
